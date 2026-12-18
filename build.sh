@@ -19,10 +19,12 @@ cp "$SCRATCH/release/CopilotoDeCalls" "$APP/Contents/MacOS/CopilotoDeCalls"
 cp Info.plist "$APP/Contents/Info.plist"
 cp AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 
+# Tira atributos extras do Mac (senão a assinatura quebra fora do Finder).
+xattr -cr "$APP"
 # Assinatura simples (sem conta paga da Apple). Na 1ª abertura o Mac avisa: ver o README.
 codesign --force --sign - "$APP"
 
-(cd dist && rm -f Copiloto-de-Calls.zip && ditto -c -k --keepParent "$NOME.app" Copiloto-de-Calls.zip)
+(cd dist && rm -f Copiloto-de-Calls.zip && ditto -c -k --norsrc --noextattr --keepParent "$NOME.app" Copiloto-de-Calls.zip)
 echo "Pronto: $APP"
 echo "Zip para distribuir: dist/Copiloto-de-Calls.zip"
 
