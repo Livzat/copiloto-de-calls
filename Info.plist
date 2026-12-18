@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.livzat.copilotodecalls</string>
+    <key>CFBundleName</key>
+    <string>Copiloto de Calls</string>
+    <key>CFBundleDisplayName</key>
+    <string>Copiloto de Calls</string>
+    <key>CFBundleExecutable</key>
+    <string>CopilotoDeCalls</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>O Copiloto de Calls ouve o seu microfone para transcrever o que você fala na call.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>O Copiloto de Calls transcreve a call no próprio Mac, sem mandar o áudio para fora.</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Código aberto (licença MIT). Feito pela Livzat.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>O Copiloto de Calls ouve o som da call (a outra pessoa) para transcrever e traduzir.</string>
+</dict>
+</plist>

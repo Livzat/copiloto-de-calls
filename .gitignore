@@ -1,0 +1,16 @@
+# Compilação
+.build/
+dist/
+*.zip
+
+# Nunca subir: chaves, conversas, resumos, documentos
+.env
+*.env
+.env.*
+sessoes/
+calls/
+agentes/
+*.log
+
+# Mac
+.DS_Store
